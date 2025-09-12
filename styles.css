@@ -318,6 +318,11 @@ h3 {
     margin-top: 12px;
 }
 
+footer{
+text-align: center;
+color: antiquewhite;
+}
+
 /* Responsive para timeline */
 @media (max-width: 768px) {
     .timeline::before {
