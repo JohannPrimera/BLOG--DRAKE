@@ -6,8 +6,10 @@
     --bg-3: #1a1a22;
     --accent-1: #ffffff;
     --accent-2: #9aa0a6;
-    --chip-1: #6b7280; /* slate */
-    --chip-2: #374151; /* gray-700 */
+    --chip-1: #6b7280;
+    /* slate */
+    --chip-2: #374151;
+    /* gray-700 */
     --tint: rgba(255, 255, 255, 0.12);
     --tint-strong: rgba(255, 255, 255, 0.2);
 }
@@ -58,14 +60,14 @@ head {
     border-radius: 20px;
     margin: 20px auto;
     display: block;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
     border: 3px solid var(--tint);
 }
 
 .drake-image:hover {
     transform: scale(1.05);
     transition: 0.3s ease;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
     border-color: var(--tint-strong);
 }
 
@@ -84,7 +86,7 @@ h1 {
     text-align: center;
     font-size: 2.5em;
     margin-bottom: 30px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
     color: #ffffff;
@@ -117,7 +119,7 @@ h3 {
     border-radius: 15px;
     padding: 20px;
     margin: 20px 0;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     border: 1px solid var(--tint);
 }
 
@@ -165,12 +167,12 @@ h3 {
     gap: 15px;
     border: 1px solid var(--tint);
     transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
 .song-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
     border-color: var(--tint-strong);
 }
 
@@ -208,7 +210,7 @@ h3 {
     object-fit: cover;
     border-radius: 10px;
     margin-left: auto;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
     border: 1px solid var(--tint);
     opacity: 1;
     transform: none;
@@ -272,7 +274,7 @@ h3 {
     font-weight: 700;
     font-size: 16px;
     font-family: 'Poppins', sans-serif;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
     position: relative;
     z-index: 2;
     min-width: 80px;
@@ -285,7 +287,7 @@ h3 {
     padding: 20px;
     margin: 0 30px;
     border: 1px solid var(--tint);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     flex: 1;
     max-width: 300px;
     transition: all 0.3s ease;
@@ -293,7 +295,7 @@ h3 {
 
 .timeline-content:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
     border-color: var(--tint-strong);
 }
 
@@ -318,9 +320,29 @@ h3 {
     margin-top: 12px;
 }
 
-footer{
-text-align: center;
-color: antiquewhite;
+footer {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px 0 15px 0;
+    margin-top: 50px;
+    border-top: 2px solid var(--tint);
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 -6px 20px rgba(0,0,0,0.22);
+    font-size: 1.1em;
+    letter-spacing: 1px;
+}
+
+footer a {
+    color: #e5e7eb;
+    text-decoration: underline;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: #ff6b6b;
 }
 
 /* Responsive para timeline */
@@ -328,24 +350,24 @@ color: antiquewhite;
     .timeline::before {
         left: 20px;
     }
-    
+
     .timeline-item {
         flex-direction: row !important;
         padding-left: 50px;
     }
-    
+
     .timeline-year {
         position: absolute;
         left: -30px;
         top: 50%;
         transform: translateY(-50%);
     }
-    
+
     .timeline-content {
         margin: 0;
         max-width: none;
     }
-    
+
     .songs-grid {
         grid-template-columns: 1fr;
     }
